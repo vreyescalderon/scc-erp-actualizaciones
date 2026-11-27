@@ -1,0 +1,8 @@
+{
+  "version": "9.4",
+  "fecha": "2026-11-27",
+  "novedades": "Las actualizaciones se publican desde GitHub. Incluye menú Ayuda, plan de cuentas editable y comparación del F29.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.4/SCC_ERP_Setup.exe",
+  "sha256": "a178118cfed0c19153d5f083a2f0abaa9a872afd49457c0e98f2d27d9e5dd187",
+  "firma": "VjIl_8jsYS4-iUhFjYMutRZpzbpOMy3xDKJJQRDK74H27Fsty2WlmDzkpn4mXlyFEhkCnmggjQ6EVH7to34bCQ"
+}
