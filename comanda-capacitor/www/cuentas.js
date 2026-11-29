@@ -124,7 +124,8 @@ export function crearCuentas({ estado, db, render, aviso, esc, $, abrirModal, ce
           <h2 class="marca">Comanda</h2><p>Mesas, comandas, caja, stock y contabilidad para tu cafetería.</p></div>${err}
         <div class="botones"><button class="grande" onclick="app.cuentas.ir('codigo')">${ic('usuario', 20)} Tengo un código de local</button>
           <button class="sec" onclick="app.cuentas.ir('registro')">${ic('mas', 18)} Crear mi cafetería (${config.diasPrueba} días gratis)</button>
-          <button class="enlace" onclick="app.cuentas.ir('correo')">Soy dueño/a: entrar con correo</button></div>${botonInstalar()}`;
+          <button class="enlace" onclick="app.cuentas.ir('correo')">Soy dueño/a: entrar con correo</button>
+          <button class="enlace" onclick="app.ayuda('entrar')">${ic('ayuda', 16)} ¿Cómo entro?</button></div>${botonInstalar()}`;
       case 'codigo': return `${volver('bienvenida')}<h2>Código del local</h2><p style="color:var(--suave)">Pídeselo al administrador. Solo se ingresa una vez en este celular.</p>${err}
         <input id="cuCodigo" placeholder="Ej: TOTO-4821" autocapitalize="characters" onkeydown="if(event.key==='Enter')app.cuentas.usarCodigo()">
         <button class="grande" style="margin-top:12px" onclick="app.cuentas.usarCodigo()">Continuar</button>`;
@@ -134,7 +135,8 @@ export function crearCuentas({ estado, db, render, aviso, esc, $, abrirModal, ce
         <label>PIN</label><input id="cuPin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password" placeholder="6 números" onkeydown="if(event.key==='Enter')app.cuentas.entrarPin()">
         <button class="grande" style="margin-top:14px" onclick="app.cuentas.entrarPin()">Entrar</button>
         <div class="botones" style="margin-top:10px"><button class="enlace" onclick="app.cuentas.ir('correo')">Soy dueño/a: entrar con correo</button>
-          <button class="enlace" onclick="app.cuentas.cambiarLocal()">Usar otro local</button></div>${botonInstalar()}`;
+          <button class="enlace" onclick="app.cuentas.cambiarLocal()">Usar otro local</button>
+          <button class="enlace" onclick="app.ayuda('entrar')">${ic('ayuda', 16)} ¿Cómo entro?</button></div>${botonInstalar()}`;
       case 'correo': return `${volver(p ? 'login' : 'bienvenida')}<h2>Entrar con correo</h2>${err}
         <label>Correo</label><input id="cuEmail" type="email" autocomplete="email">
         <label>Contraseña</label><input id="cuClave" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')app.cuentas.entrarCorreo()">
@@ -211,7 +213,7 @@ export function crearCuentas({ estado, db, render, aviso, esc, $, abrirModal, ce
     if (v.detalle) return detalleLocal();
     const ls = [...(v.locales || [])].sort((a, b) => (b.creado || 0) - (a.creado || 0));
     const n = k => ls.filter(l => estadoLocal(l)[2] === k).length;
-    return `<div class="titMesa"><h2>Panel general</h2><button class="salir" onclick="app.cuentas.cerrarSesion()">${ic('salir', 18)}<span>Salir</span></button></div>
+    return `<div class="titMesa"><h2>Panel general</h2><button class="salir ayudaBtn" onclick="app.ayuda()" aria-label="Ayuda">${ic('ayuda', 18)}</button><button class="salir" onclick="app.cuentas.cerrarSesion()">${ic('salir', 18)}<span>Salir</span></button></div>
       <div class="kpis cuatro"><div><small>Locales</small><b>${ls.length}</b></div><div><small>Pagados</small><b>${n('pagado')}</b></div>
         <div><small>En prueba</small><b>${n('prueba')}</b></div><div><small>Vencidos</small><b>${n('vencido') + n('suspendido')}</b></div></div>
       <div class="buscador">${ic('buscar', 18)}<input placeholder="Buscar por nombre o código" oninput="app.cuentas.filtrar(this.value)"></div>

@@ -198,3 +198,9 @@ a{color:var(--cafe)}
 .kpis.cuatro b{font-size:18px}
 .banda.soporte{background:color-mix(in srgb,#3b82f6 16%,var(--blanco));border-color:#3b82f6;color:var(--texto)}
 .titMesa .salir{background:var(--blanco);color:var(--texto);border:1px solid var(--borde);border-radius:14px;padding:9px 12px;font-size:13px}
+
+.ayudaBtn{padding:9px 10px!important;display:inline-flex;align-items:center}
+.titMesa .ayudaBtn{margin-left:auto;margin-right:8px}
+.ayuda .paso{background:var(--blanco);border:1px solid var(--borde);border-radius:14px;padding:12px 14px;margin:8px 0}
+.ayuda .paso p{margin:4px 0 0;color:var(--suave);font-size:14px;line-height:1.5}
+#modalCaja h2 .ic{vertical-align:-3px;color:var(--cafe)}

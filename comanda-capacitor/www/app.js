@@ -7,6 +7,8 @@ import { crearInventario, descontarStock, stockBajo, prodBajo } from './inventar
 import { crearContabilidad } from './contabilidad.js';
 import { crearCuentas } from './cuentas.js';
 import { iniciarInstalar, instalar } from './instalar.js';
+import { crearAyuda } from './ayuda.js';
+import { revisarActualizacion } from './actualizar.js';
 
 const ROLES = {
   mesero: { nombre: 'Mesero', icono: 'mesero' },
@@ -68,15 +70,16 @@ function render() {
     $('#barra').innerHTML = '';
     $('#vista').innerHTML = cuentas.pantalla();
     pintarNav();
+    if (estado.cuentas.pantalla === 'panel' && $('#modal').classList.contains('oculto')) ayuda.primeraVez();
     return;
   }
   if (!estado.rol) {
-    $('#barra').innerHTML = `${logo}<div class="saludo"><small>Hola, ${esc(estado.nombre())} 👋</small><h1>${esc(local)}</h1></div>${salir}`;
+    $('#barra').innerHTML = `${logo}<div class="saludo"><small>Hola, ${esc(estado.nombre())} 👋</small><h1>${esc(local)}</h1></div>${ayuda.boton()}${salir}`;
     $('#vista').innerHTML = cuentas.pantallaRoles(k => ic(ROLES[k].icono, 30));
     pintarNav();
     return;
   }
-  $('#barra').innerHTML = `${logo}<div class="saludo"><small>Hola, ${esc(estado.nombre())} 👋</small><h1>${esc(local)}</h1></div>${salir}`;
+  $('#barra').innerHTML = `${logo}<div class="saludo"><small>Hola, ${esc(estado.nombre())} 👋</small><h1>${esc(local)}</h1></div>${ayuda.boton()}${salir}`;
   const vista = estado.rol === 'admin' ? estado.adminVista : estado.rol;
   // Sin licencia vigente: solo Gestión (ver y exportar); el resto queda bloqueado.
   const bloqueado = !cuentas.licencia().vigente && vista !== 'gestion';
@@ -84,6 +87,7 @@ function render() {
     ? `<div class="vacio"><span class="avatar">${ic('alerta', 34)}</span><p>Esta sección está bloqueada hasta activar la versión final.</p></div>`
     : ({ gestion: pantallaAdmin, mesas: pantallaMesero, mesero: pantallaMesero, caja: pantallaCaja, cocina: pantallaCocina })[vista]());
   pintarNav();
+  if ($('#modal').classList.contains('oculto')) ayuda.primeraVez();
 }
 
 // Barra inferior solo para Admin: cambia entre las vistas de cada rol y la gestión.
@@ -329,8 +333,10 @@ window.app = {
   }
 };
 
+const ayuda = crearAyuda({ estado, abrirModal, leerPref, guardarPref });
 const cuentas = crearCuentas({ estado, db, render, aviso, esc, $, abrirModal, cerrarModal, leerPref, guardarPref, alListo: iniciarDatos });
 window.app.cuentas = cuentas.acciones;
+window.app.ayuda = sec => ayuda.abrir(sec);
 window.app.instalar = () => instalar(abrirModal);
 iniciarInstalar(() => { if (estado.cuentas?.pantalla !== 'app') render(); });
 const mesero = crearMesero({ estado, db, render, aviso, esc, pesos, $, leerPref, guardarPref, abrirModal, cerrarModal, descontar: items => descontarStock(db, estado, items) });
@@ -395,6 +401,7 @@ function iniciarDatos() {
     return;
   }
   cuentas.arrancar();
+  setTimeout(() => revisarActualizacion(abrirModal), 2500);
   // Actualiza los minutos de espera en cocina.
   setInterval(() => { if ((estado.rol === 'cocina' || estado.adminVista === 'cocina') && $('#modal').classList.contains('oculto')) render(); }, 30000);
   if (!window.Capacitor?.isNativePlatform?.() && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

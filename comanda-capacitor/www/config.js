@@ -8,5 +8,9 @@ export const config = {
   correoDuena: 'coachcontabilidad@gmail.com',
   // Dirección web de Comanda, para compartir accesos desde la app instalada.
   urlWeb: 'https://effortless-custard-84d843.netlify.app/instalar/',
+  // Versión de esta app y archivo donde se publica la última (aviso de actualización del APK).
+  version: '1.2',
+  versionCodigo: 3,
+  urlVersion: 'https://effortless-custard-84d843.netlify.app/version.json',
   contabilidad: { nombre: 'Tania López · Coach Contabilidad', whatsapp: '56963403531' }
 };
