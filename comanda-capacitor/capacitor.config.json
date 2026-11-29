@@ -1,0 +1,7 @@
+{
+  "appId": "cl.coachcontabilidad.comanda",
+  "appName": "Comanda",
+  "webDir": "www",
+  "backgroundColor": "#141416",
+  "android": { "allowMixedContent": false }
+}
