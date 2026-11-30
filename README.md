@@ -1,6 +1,6 @@
-# SCC ERP · Actualizaciones
+# Wenüy de coachcontabilidad (ex SCC ERP) · Actualizaciones
 
-Descargas de **SCC ERP** (Sistema Coach Contable ERP).
+Descargas de **Wenüy de coachcontabilidad** (antes SCC ERP, Sistema Coach Contable ERP).
 © Coach Contabilidad SpA – Tania López Moncada.
 
 - `scc_erp_version.json`: última versión publicada, con el SHA-256 del instalador y su firma digital. El programa lo consulta al abrirse.

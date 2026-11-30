@@ -1,8 +1,8 @@
 {
-  "version": "9.6",
+  "version": "9.7.5",
   "fecha": "2026-11-30",
-  "novedades": "Menú por bloques con buscador, Operación Renta F22 (14 A, 14 D N°3 y N°8, socios, propuesta SII), proyección de renta, DJ 1879 y 1887, y parámetros legales por fecha (Ley 21.850).",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.6/SCC_ERP_Setup.exe",
-  "sha256": "272e308cdd5c4f5e2d6481a3ac8567fedd36e66b91579f548ed13e639289d753",
-  "firma": "DFoPBmQEMWX9L-gWX3AW-zENrAek_IfoUMzz2V9UWATrUJQGXL1Ot3Eu6s1WO8qy5STVQIna5Vu6ZLKOnicxFA"
+  "novedades": "Nuevo nombre e imagen: Wenüy de coachcontabilidad. Agenda de trabajos, Panel IVA y mensajes por WhatsApp; descarga segura desde el SII (compras y ventas, F29) e Incorporar cliente con su historia (F29, F22, DJ, giros, multas y deudas), solo consulta y con claves opcionales cifradas en el PC.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.7.5/SCC_ERP_Setup.exe",
+  "sha256": "36b19d45d1b9465d8b630089095bf8ed2b1c4b739c12de106232f0b48aebb461",
+  "firma": "df13aLV_1k6lSmmDTSti1jY_0G3Zi4oG9kSRcWuUicSiH9D0B5YHBwYDyO86_GHIwGp5TmetoL0XoRRv554ajA"
 }
