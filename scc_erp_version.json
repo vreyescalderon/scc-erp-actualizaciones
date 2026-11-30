@@ -1,8 +1,8 @@
 {
-  "version": "9.5",
-  "fecha": "2026-11-29",
-  "novedades": "Cuenta SCC ERP: prueba gratuita de 30 días, clave de producto por RUT con máximo de PCs y administración desde el Panel de Coach Contabilidad.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.5/SCC_ERP_Setup.exe",
-  "sha256": "348c6d4b09aab3c69c0bb32f80dedafad3e6825392a8de4a2e9519a21d02ef3e",
-  "firma": "CuWMkoixMLiWLR6f1kLDX0bXw49ZwRYAgVGEYOXRnpfxZgwfJj92U2UvWqAFCYfNcRcdh6D5SiYJCUBcDzkhpA"
+  "version": "9.6",
+  "fecha": "2026-11-30",
+  "novedades": "Menú por bloques con buscador, Operación Renta F22 (14 A, 14 D N°3 y N°8, socios, propuesta SII), proyección de renta, DJ 1879 y 1887, y parámetros legales por fecha (Ley 21.850).",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.6/SCC_ERP_Setup.exe",
+  "sha256": "272e308cdd5c4f5e2d6481a3ac8567fedd36e66b91579f548ed13e639289d753",
+  "firma": "DFoPBmQEMWX9L-gWX3AW-zENrAek_IfoUMzz2V9UWATrUJQGXL1Ot3Eu6s1WO8qy5STVQIna5Vu6ZLKOnicxFA"
 }
