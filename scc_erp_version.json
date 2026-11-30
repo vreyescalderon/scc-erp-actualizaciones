@@ -1,8 +1,8 @@
 {
-  "version": "9.4",
-  "fecha": "2026-11-27",
-  "novedades": "Las actualizaciones se publican desde GitHub. Incluye menú Ayuda, plan de cuentas editable y comparación del F29.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.4/SCC_ERP_Setup.exe",
-  "sha256": "a178118cfed0c19153d5f083a2f0abaa9a872afd49457c0e98f2d27d9e5dd187",
-  "firma": "VjIl_8jsYS4-iUhFjYMutRZpzbpOMy3xDKJJQRDK74H27Fsty2WlmDzkpn4mXlyFEhkCnmggjQ6EVH7to34bCQ"
+  "version": "9.5",
+  "fecha": "2026-11-29",
+  "novedades": "Cuenta SCC ERP: prueba gratuita de 30 días, clave de producto por RUT con máximo de PCs y administración desde el Panel de Coach Contabilidad.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.5/SCC_ERP_Setup.exe",
+  "sha256": "348c6d4b09aab3c69c0bb32f80dedafad3e6825392a8de4a2e9519a21d02ef3e",
+  "firma": "CuWMkoixMLiWLR6f1kLDX0bXw49ZwRYAgVGEYOXRnpfxZgwfJj92U2UvWqAFCYfNcRcdh6D5SiYJCUBcDzkhpA"
 }
