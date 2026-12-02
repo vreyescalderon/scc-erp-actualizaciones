@@ -1,8 +1,8 @@
 {
-  "version": "9.7.5",
-  "fecha": "2026-11-30",
-  "novedades": "Nuevo nombre e imagen: Wenüy de coachcontabilidad. Agenda de trabajos, Panel IVA y mensajes por WhatsApp; descarga segura desde el SII (compras y ventas, F29) e Incorporar cliente con su historia (F29, F22, DJ, giros, multas y deudas), solo consulta y con claves opcionales cifradas en el PC.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.7.5/SCC_ERP_Setup.exe",
-  "sha256": "36b19d45d1b9465d8b630089095bf8ed2b1c4b739c12de106232f0b48aebb461",
-  "firma": "df13aLV_1k6lSmmDTSti1jY_0G3Zi4oG9kSRcWuUicSiH9D0B5YHBwYDyO86_GHIwGp5TmetoL0XoRRv554ajA"
+  "version": "9.8.6",
+  "fecha": "2026-12-02",
+  "novedades": "Tasa SANNA en parámetros legales por fecha (ya no se pide cada mes), aviso de nuevo mes con la tasa SANNA y aviso al cerrar el programa.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.8.6/SCC_ERP_Setup.exe",
+  "sha256": "000e14c4ef80a81926e96389c22cd39c7f9c4d40eea052b847c6821cf0d5198d",
+  "firma": "99bAoGqS7qOHlcI8nkM8Y8rermvzxbVBO8HcpLCXVn2BXHGP2wLmw6ckYf4PzsXrj4PwNpQwxgU5rnei9uwMRw"
 }
