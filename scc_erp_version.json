@@ -1,8 +1,8 @@
 {
-  "version": "9.8.6",
+  "version": "9.8.8",
   "fecha": "2026-12-02",
-  "novedades": "Tasa SANNA en parámetros legales por fecha (ya no se pide cada mes), aviso de nuevo mes con la tasa SANNA y aviso al cerrar el programa.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.8.6/SCC_ERP_Setup.exe",
-  "sha256": "000e14c4ef80a81926e96389c22cd39c7f9c4d40eea052b847c6821cf0d5198d",
-  "firma": "99bAoGqS7qOHlcI8nkM8Y8rermvzxbVBO8HcpLCXVn2BXHGP2wLmw6ckYf4PzsXrj4PwNpQwxgU5rnei9uwMRw"
+  "novedades": "Bienvenida con manual de usuario, tope APV y cesantía 11 años como valores legales, UF provisoria con aviso, parámetros iniciales incluidos, «¿Olvidaste tu clave?» en la instalación.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.8.8/SCC_ERP_Setup.exe",
+  "sha256": "d20cddd3506240a9e9bedfaf7eb356b4ef3ba7a947abaaed7efece63b127e824",
+  "firma": "f_zCG-mIf_ahci9SUgmFg8VvY40v7dhzUX91xOu7nCIazCodDJeS6-ka3CVoN-a2cotcX7IFOt5PQ7NCP8Tvog"
 }
