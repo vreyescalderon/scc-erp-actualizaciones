@@ -1,8 +1,8 @@
 {
-  "version": "9.9.2",
+  "version": "9.9.3",
   "fecha": "2026-12-07",
-  "novedades": "Importar SII y Balance: la pantalla se desplaza completa y la tabla de documentos tiene su barra; se muestran los motivos de los documentos con error.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.2/SCC_ERP_Setup.exe",
-  "sha256": "97fa91457d8a9cf5795cd0b24ebf7afcf850fa817a5c2e196f847a4fe7fe5410",
-  "firma": "9JQaRbGLgp7wcmWTSw_6dBAaunPfbmZrFQ9YiFA2h-ELkswu-oO8Vv5Ke_4j_pUGt6ZmKG-VyGBfXMTae04Fww"
+  "novedades": "Ventas con boleta: la descarga del SII trae también el resumen de ventas (boletas y comprobantes de pago) y lo importa con su IVA débito.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.3/SCC_ERP_Setup.exe",
+  "sha256": "6884939e3eb94af49bfab03943987fb32ebb1b0c4a9fbdab8fd69cf09666ff19",
+  "firma": "D-oHMZcS_vuNPTSqCZ0nd9k4myMNR2XH7dEJDD2zRSe3EPr3j2H_mra9fBAgYBNVMOY7q2HTbCrzIKc5Y-kyTA"
 }
