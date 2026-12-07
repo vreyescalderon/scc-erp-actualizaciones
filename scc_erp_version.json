@@ -1,8 +1,8 @@
 {
-  "version": "9.8.8",
-  "fecha": "2026-12-02",
-  "novedades": "Bienvenida con manual de usuario, tope APV y cesantía 11 años como valores legales, UF provisoria con aviso, parámetros iniciales incluidos, «¿Olvidaste tu clave?» en la instalación.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.8.8/SCC_ERP_Setup.exe",
-  "sha256": "d20cddd3506240a9e9bedfaf7eb356b4ef3ba7a947abaaed7efece63b127e824",
-  "firma": "f_zCG-mIf_ahci9SUgmFg8VvY40v7dhzUX91xOu7nCIazCodDJeS6-ka3CVoN-a2cotcX7IFOt5PQ7NCP8Tvog"
+  "version": "9.9.1",
+  "fecha": "2026-12-07",
+  "novedades": "Previred al crear un cliente: importa la planilla PDF o ingresa con la clave guardada del empleador; trae mutual, caja y trabajadores (incluye 9.9: datos del trabajador desde Previred y DJ del año).",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.1/SCC_ERP_Setup.exe",
+  "sha256": "869f25d9cd176aae084171d0539da3bcc39af5a707a3c4a002db0cf62932cdb7",
+  "firma": "R8byES0-03X-giGpevzhQqPnUg9N5vFkRm8kDWERDXDJquac1GFkWhqf-s3Y4GDr5ia9VMIOq-PicqVJ4H53_g"
 }
