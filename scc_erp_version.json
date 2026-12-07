@@ -1,8 +1,8 @@
 {
-  "version": "9.9.1",
+  "version": "9.9.2",
   "fecha": "2026-12-07",
-  "novedades": "Previred al crear un cliente: importa la planilla PDF o ingresa con la clave guardada del empleador; trae mutual, caja y trabajadores (incluye 9.9: datos del trabajador desde Previred y DJ del año).",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.1/SCC_ERP_Setup.exe",
-  "sha256": "869f25d9cd176aae084171d0539da3bcc39af5a707a3c4a002db0cf62932cdb7",
-  "firma": "R8byES0-03X-giGpevzhQqPnUg9N5vFkRm8kDWERDXDJquac1GFkWhqf-s3Y4GDr5ia9VMIOq-PicqVJ4H53_g"
+  "novedades": "Importar SII y Balance: la pantalla se desplaza completa y la tabla de documentos tiene su barra; se muestran los motivos de los documentos con error.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.2/SCC_ERP_Setup.exe",
+  "sha256": "97fa91457d8a9cf5795cd0b24ebf7afcf850fa817a5c2e196f847a4fe7fe5410",
+  "firma": "9JQaRbGLgp7wcmWTSw_6dBAaunPfbmZrFQ9YiFA2h-ELkswu-oO8Vv5Ke_4j_pUGt6ZmKG-VyGBfXMTae04Fww"
 }
