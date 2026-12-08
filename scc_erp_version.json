@@ -1,8 +1,8 @@
 {
-  "version": "9.9.3",
-  "fecha": "2026-12-07",
-  "novedades": "Ventas con boleta: la descarga del SII trae también el resumen de ventas (boletas y comprobantes de pago) y lo importa con su IVA débito.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.3/SCC_ERP_Setup.exe",
-  "sha256": "6884939e3eb94af49bfab03943987fb32ebb1b0c4a9fbdab8fd69cf09666ff19",
-  "firma": "D-oHMZcS_vuNPTSqCZ0nd9k4myMNR2XH7dEJDD2zRSe3EPr3j2H_mra9fBAgYBNVMOY7q2HTbCrzIKc5Y-kyTA"
+  "version": "9.9.4",
+  "fecha": "2026-12-08",
+  "novedades": "Importar SII: usted decide qué documentos se cargan (casilla Cargar desmarcable, Marcar y Desmarcar todos); los ya registrados o repetidos vienen sin marcar.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.4/SCC_ERP_Setup.exe",
+  "sha256": "3fc3e6eed28cb8d782cd5a7afa96efb0389507c3ada014a4dde36cbf79d11e11",
+  "firma": "UuycszvSrwSnSVo4Wd30G9tQSk2SikmXFQ2kvnaVKTwfho6ZQD4UZL_CFQqLsOPsNu0oesUaVX3TNA2CYiWiog"
 }
