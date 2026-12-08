@@ -1,8 +1,8 @@
 {
-  "version": "9.9.4",
+  "version": "9.9.6",
   "fecha": "2026-12-08",
-  "novedades": "Importar SII: usted decide qué documentos se cargan (casilla Cargar desmarcable, Marcar y Desmarcar todos); los ya registrados o repetidos vienen sin marcar.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.4/SCC_ERP_Setup.exe",
-  "sha256": "3fc3e6eed28cb8d782cd5a7afa96efb0389507c3ada014a4dde36cbf79d11e11",
-  "firma": "UuycszvSrwSnSVo4Wd30G9tQSk2SikmXFQ2kvnaVKTwfho6ZQD4UZL_CFQqLsOPsNu0oesUaVX3TNA2CYiWiog"
+  "novedades": "Importar SII: los documentos con error ya no quedan marcados y al cargar se saltan; descarga del SII espaciada con reintento si responde 429.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.6/SCC_ERP_Setup.exe",
+  "sha256": "6ac8161fc838b7c674e6caa70fa720629498c86ec87cc1b57444209592975cf5",
+  "firma": "C2CiODBYKnSJoLGdLyjSdXxSZBezAwZv3DqBOy77Jn7zPe4nIyfAzItyhStiyFLlO1Gvu5jmUPuwNbHdE55Ydw"
 }
