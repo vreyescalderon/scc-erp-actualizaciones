@@ -1,8 +1,8 @@
 {
-  "version": "9.9.8",
-  "fecha": "2026-12-09",
-  "novedades": "Previred con una sola clave del contador para todos los clientes (elige la empresa en Previred y Wenüy verifica que sea la correcta); copia del resumen de ventas del SII para revisar boletas.",
-  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.8/SCC_ERP_Setup.exe",
-  "sha256": "6401653199f22a11d3c8b3d9d475f2820581793a086c3ba649cd8332d9188238",
-  "firma": "X2kKD6bx4FX-fBOFhL4-NPZ5uL7ycwGikqHX6sc53PQr0_GfM_3aCwJAfkbWQgpEqtcE8DokoO2XlUo9rHGJlQ"
+  "version": "9.9.9",
+  "fecha": "2026-12-12",
+  "novedades": "Importar SII en 3 pasos con tabla del año, boletas por nombre y desde F29, compras con boleta desde Excel, abrir carpeta de descargas.",
+  "descarga": "https://raw.githubusercontent.com/vreyescalderon/scc-erp-actualizaciones/main/versiones/v9.9.9/SCC_ERP_Setup.exe",
+  "sha256": "95a4ce0dc637da9eb76071fb7af868de356906287f0ecc103ec29cd7eedb69ef",
+  "firma": "gxyP-IiuaI3GF3SEIuZfUKVyfu3mjzy86vg7O7PhHPz6A5U73UM7JgtKbeecLF5T5SFReSAIdRMBN22dzMaH4A"
 }
